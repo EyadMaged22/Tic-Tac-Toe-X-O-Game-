@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-O-Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Title name -->
+
+    <div class="title"><span>X O </span>Game</div>
+    <hr>
+    <br>
+    <br>
+    
+    <!-- Design Celles -->
+
+    <section class="game">
+
+
+
+        <div class="cell" id="item1"onclick="game(this.id)"></div>
+        <div class="cell" id="item2"onclick="game(this.id)"></div>
+        <div class="cell" id="item3"onclick="game(this.id)"></div>
+
+        <div class="cell" id="item4"onclick="game(this.id)"></div>
+        <div class="cell" id="item5"onclick="game(this.id)"></div>
+        <div class="cell" id="item6"onclick="game(this.id)"></div>
+
+        <div class="cell" id="item7"onclick="game(this.id)"></div>
+        <div class="cell" id="item8"onclick="game(this.id)"></div>
+        <div class="cell" id="item9"onclick="game(this.id)"></div>
+
+
+    </section>
+
+    <!-- Button to restart the game -->
+
+    <button id="btn">Restart Game</button>
+
+
+    <audio id="winsound" src="Audio/audio_win.mp3"></audio>
+    <audio id="drawsound" src="Audio/audio_game-over.mp3"></audio>
+    <audio id="clicksound" src="Audio/audio_click.mp3"></audio>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

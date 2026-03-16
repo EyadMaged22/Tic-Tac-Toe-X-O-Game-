@@ -1,0 +1,105 @@
+/* --- Global Styles --- */
+body {
+    background: #1a1a1a url(background.jpg) no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* --- Header Section --- */
+.title {
+    margin-top: 80px;
+    font-size: clamp(1.5rem, 8vw, 3rem); /* Dynamically scales between 1.5rem and 3rem */
+    font-weight: 700;
+    color: gold;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+hr {
+    max-width: 500px;
+    width: 80%; 
+    height: 2px;
+    background-color: skyblue;
+    border: 0;
+    margin: 10px auto;
+}
+
+/* --- Game Board --- */
+.game {
+    /* Responsive sizing: 90% of width on mobile, max 400px on desktop */
+    width: 90vw;
+    height: 90vw;
+    max-width: 400px;
+    max-height: 400px;
+    
+    margin: 20px auto;
+    background-color: skyblue;
+    color: white;
+    border: 6px solid lightblue;
+    border-radius: 12px;
+    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    
+    /* Touch optimization */
+    touch-action: manipulation; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* --- Grid Cells --- */
+.cell {
+    border: 4px solid lightblue; 
+    font-size: clamp(2rem, 15vw, 5rem); /* Scalable X and O size */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none; /* Prevents text highlighting when tapping fast */
+    transition: background 0.2s ease;
+}
+
+.cell:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* --- Control Button --- */
+button {
+    height: 55px;
+    width: 220px;
+    border: none;
+    border-radius: 30px; /* Rounded pill shape looks better on mobile */
+    background-color: #007fb1;
+    color: white;
+    font-size: 1.1rem;
+    margin-top: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+    background-color: #1e90ff;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* --- Small Screen Adjustments --- */
+@media (max-width: 350px) {
+    .game {
+        width: 95vw;
+        height: 95vw;
+    }
+}
